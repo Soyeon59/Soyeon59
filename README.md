@@ -26,7 +26,7 @@ I build computational pipelines that turn multi-omics data into testable biology
 | Single-cell | Seurat · Monocle3 · MAGIC · Harmony · scVI |
 | Deep learning & foundation models | PyTorch · Geneformer · scGPT |
 | Scientific Python | NumPy · SciPy · pandas · Jupyter |
-| Methods | Survival analysis · PLS / VIP · NMF · trajectory inference · permutation tests |
+| Methods | Survival analysis · PLS / VIP · NMF · trajectory inference · permutation tests · target transcription factor analysis · receptor-ligand interaction analysis · network analysis |
 | Tooling | Tkinter (desktop GUIs) · Git |
 
 #### Projects
