@@ -27,5 +27,8 @@ I build computational pipelines that turn multi-omics data into testable biology
 
 | Project | Description |
 |---|---|
+| [pls-vip-permutation](https://github.com/Soyeon59/pls-vip-permutation) | PLS regression of gene expression on clinical severity with VIP and permutation tests, supporting missing values; COVID-19 example *(Python)* |
+| [tcga-expression-survival](https://github.com/Soyeon59/tcga-expression-survival) | Kaplan-Meier / log-rank survival screening of genes in TCGA cohorts; pancreatic cancer example *(Python)* |
+| [pseudotime-consensus-modules](https://github.com/Soyeon59/pseudotime-consensus-modules) | Sampling-robust gene modules along single-cell pseudotime: 2,000 subsamples, Monocle3, MAGIC, reference-profile matching *(R, Python, MATLAB)* |
 | [stereoseq-viewer](https://github.com/Soyeon59/stereoseq-viewer) | Desktop viewer that maps gene expression onto Stereo-seq tissue sections, with layered gene overlays and expression-based bin filtering *(Python, Tkinter, matplotlib)* |
 | [nmf-analysis](https://github.com/Soyeon59/nmf-analysis) | Python toolkit for A-orthogonal NMF clustering, p-value integration and permutation-based differential statistics on omics data *(Python, NumPy, SciPy)* |
