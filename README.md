@@ -1,6 +1,8 @@
 ### Hi, I'm Soyeon Chun 👋
 
-PhD candidate in **Systems Biology** at **Seoul National University**.
+PhD candidate in **Systems Biology** at **Seoul National University** (expected Feb 2027).
+Dissertation: *A Systems Approach to Discover Candidate Therapeutic Targets*
+
 I build computational pipelines that turn multi-omics data into testable biology, with a focus on single-cell and spatial transcriptomics, clinical data integration, and drug target discovery.
 
 #### Research interests
