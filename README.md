@@ -17,8 +17,15 @@ I build computational pipelines that turn multi-omics data into testable biology
 | Area | Tools |
 |---|---|
 | Languages | Python · R · MATLAB · Shell (Bash) |
-| Single-cell | Seurat · Monocle3 · Harmony · scVI |
+| Single-cell | Seurat · Monocle3 · MAGIC · Harmony · scVI |
 | Deep learning & foundation models | PyTorch · Geneformer · scGPT |
 | Scientific Python | NumPy · SciPy · pandas · Jupyter |
 | Methods | Survival analysis · clinical data integration · multi-omics integration · NMF · trajectory inference · permutation tests |
 | Tooling | Tkinter (desktop GUIs) · Git |
+
+#### Projects
+
+| Project | Description |
+|---|---|
+| [stereoseq-viewer](https://github.com/Soyeon59/stereoseq-viewer) | Desktop viewer that maps gene expression onto Stereo-seq tissue sections, with layered gene overlays and expression-based bin filtering *(Python, Tkinter, matplotlib)* |
+| [nmf-analysis](https://github.com/Soyeon59/nmf-analysis) | Python toolkit for A-orthogonal NMF clustering, p-value integration and permutation-based differential statistics on omics data *(Python, NumPy, SciPy)* |
