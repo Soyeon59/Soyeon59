@@ -22,6 +22,7 @@ I build computational pipelines that turn multi-omics data into testable biology
 | Omics data | WES · WGS · single-cell RNA-seq · ATAC-seq · TCR / BCR repertoire · spatial transcriptomics · proteomics · metabolomics |
 | Integration | multi-dataset integration · multi-omics integration · clinical data integration |
 | Databases | GEO · TCGA · CPTAC · GTEx · CCLE · UK Biobank · dbGaP |
+| Tools & resources | HOMER · IGV · DAVID · ConsensusPathDB · Human Protein Atlas |
 | Single-cell | Seurat · Monocle3 · MAGIC · Harmony · scVI |
 | Deep learning & foundation models | PyTorch · Geneformer · scGPT |
 | Scientific Python | NumPy · SciPy · pandas · Jupyter |
