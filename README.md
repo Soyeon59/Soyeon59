@@ -18,7 +18,7 @@ I build computational pipelines that turn multi-omics data into testable biology
 |---|---|
 | Languages | Python · R · MATLAB · Shell (Bash) |
 | Single-cell | Seurat · Monocle3 · MAGIC · Harmony · scVI |
-| Foundation models | Geneformer · scGPT |
+| Deep learning & foundation models | PyTorch · Geneformer · scGPT |
 | Scientific Python | NumPy · SciPy · pandas · Jupyter |
 | Methods | Survival analysis · clinical data integration · multi-omics integration · NMF · trajectory inference · permutation tests |
 | Tooling | Tkinter (desktop GUIs) · Git |
